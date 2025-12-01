@@ -2,7 +2,7 @@
 
 A minimalist, iOS-inspired note-taking Progressive Web App with offline support and gesture-based navigation, meant for personal use on an iOS device.
 
-![Demo GIF](screenshots/demo.gif)
+![Demo GIF](screenshots/demo.GIF)
 
 ## Features
 
