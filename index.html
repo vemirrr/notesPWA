@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, interactive-widget=resizes-content">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Notes">
+    <link rel="apple-touch-icon" href="./icons/icon-192x192.png">
+    <meta name="theme-color" content="#000000">
+    <title>Notes</title>
+    <link rel="manifest" href="./manifest.json">
+    <link rel="stylesheet" href="./style.css">
+    <script src="./javascript.js" defer></script>
+</head>
+<body>
+    <!-- Folders View -->
+    <div class="view" id="foldersView">
+        <div class="app">
+            <div class="header">
+                <h1>Folders</h1>
+                <div class="search-bar">
+                    <span>🔍</span>
+                    <input type="text" id="foldersSearch" placeholder="Search folders">
+                </div>
+            </div>
+            <div class="content-list" id="foldersList"></div>
+            <button class="fab" id="newFolderBtn">+</button>
+        </div>
+    </div>
+
+    <!-- Notes View -->
+    <div class="view hidden-right" id="notesView">
+        <div class="app">
+            <div class="header">
+                <div class="header-top">
+                    <button class="back-btn" id="backToFolders">← Folders</button>
+                </div>
+                <h1 id="folderTitle">Notes</h1>
+                <div class="search-bar">
+                    <span>🔍</span>
+                    <input type="text" id="notesSearch" placeholder="Search notes">
+                </div>
+            </div>
+            <div class="content-list" id="notesList"></div>
+            <button class="fab" id="newNoteBtn">+</button>
+        </div>
+    </div>
+
+    <!-- Editor View -->
+    <div class="view hidden-right" id="editorView">
+        <div class="app">
+            <div class="editor-header">
+                <button class="editor-btn" id="backToNotes">← Back</button>
+                <button class="editor-btn delete" id="deleteBtn">Delete</button>
+            </div>
+            <div class="editor-content">
+                <textarea id="noteEditor" placeholder="Start typing..."></textarea>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal for creating folders -->
+    <div class="modal-overlay" id="folderModal">
+        <div class="modal-sheet">
+            <div class="modal-header">New Folder</div>
+            <input type="text" class="modal-input" id="folderNameInput" placeholder="Folder name">
+            <div class="modal-buttons">
+                <button class="modal-btn secondary" id="cancelFolderBtn">Cancel</button>
+                <button class="modal-btn primary" id="createFolderBtn">Create</button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
